@@ -148,16 +148,27 @@ function launchConfetti() {
 // Sayt ochilganda ingliz tilini tanlash
 updateLanguage();
 
-// Sayt ochilganda musiqani avtomatik boshlash
-window.addEventListener("load", async () => {
+
+// Birinchi teginishda musiqani yoqish
+let firstInteraction = false;
+
+async function startMusicOnFirstTouch() {
+
+    if (firstInteraction) return;
+
+    firstInteraction = true;
+
     try {
         await audio.play();
         playing = true;
         updateMusicText();
     } catch (error) {
-        playing = false;
-        updateMusicText();
-
-        console.log("Brauzer avtomatik musiqa ijrosini blokladi.");
+        firstInteraction = false;
+        console.log("Musiqani yoqib bo‘lmadi");
     }
+}
+
+// Telefon va kompyuter uchun
+document.addEventListener("pointerdown", startMusicOnFirstTouch, {
+    once: true
 });
