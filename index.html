@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Farangiz ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+   <audio id="bgMusic"
+       src="assets/music.mp3"
+       autoplay
+       loop>
+</audio>
+
+    <header>
+ <a href="#" class="logo">♡</a>
+        <div class="buttons">
+            <button id="langBtn">EN</button>
+            <button id="musicBtn">♫ Musiqani yoqish</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BOSH SAHIFA -->
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <p class="subtitle"
+                   data-uz="BUGUN SENING KUNING!"
+                   data-en="TODAY IS YOUR DAY!">
+                   BUGUN SENING KUNING!
+                </p>
+
+                <h1>
+                    <span data-uz="Tug‘ilgan kuning bilan,"
+                          data-en="Happy Birthday,">
+                        Tug‘ilgan kuning bilan,
+                    </span>
+                    <br>
+                    <em>Farangiz!</em>
+                </h1>
+
+                <p class="description"
+                   data-uz="Bugun olam yanada chiroyli, chunki bugun sen tug‘ilgan kun. Senga cheksiz quvonch, baxt va eng go‘zal lahzalarni tilayman!"
+                   data-en="The world feels brighter today because it’s the day you were born. Wishing you endless joy, happiness, and beautiful moments!">
+                    Bugun olam yanada chiroyli, chunki bugun sen tug‘ilgan kun. Senga cheksiz quvonch, baxt va eng go‘zal lahzalarni tilayman!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#surprise" class="main-btn"
+                       data-uz="Sovg‘angni och 🎁"
+                       data-en="Open your gift 🎁">
+                       Sovg‘angni och 🎁
+                    </a>
+
+                    <a href="#wishes" class="second-btn"
+                       data-uz="Tilaklarni ko‘r ↓"
+                       data-en="Read wishes ↓">
+                       Tilaklarni ko‘r ↓
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-art">
+
+                <div class="birthday-card">
+                    <div class="card-top">HAPPY</div>
+
+                    <div class="cake">🎂</div>
+
+                    <div class="card-bottom">BIRTHDAY</div>
+
+                    <div class="card-name">Farangiz</div>
+                </div>
+
+                <div class="balloon balloon1">🎈</div>
+                <div class="balloon balloon2">🎈</div>
+
+                <div class="sparkle sparkle1">✦</div>
+                <div class="sparkle sparkle2">✧</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TILAKLAR -->
+        <section class="wishes section" id="wishes">
+
+            <p class="subtitle"
+               data-uz="ENG EZGU TILAKLAR"
+               data-en="WARMEST WISHES">
+               ENG EZGU TILAKLAR
+            </p>
+
+            <h2 data-uz="Senga tilagim..."
+                data-en="My wishes for you...">
+                Senga tilagim...
+            </h2>
+
+            <div class="wish-grid">
+
+                <div class="wish-card pink">
+                    <div>🌷</div>
+                    <h3 data-uz="Baxt" data-en="Happiness">Baxt</h3>
+                    <p data-uz="Har kuning tabassum va quvonchga to‘lsin."
+                       data-en="May every day bring you smiles and joy.">
+                       Har kuning tabassum va quvonchga to‘lsin.
+                    </p>
+                </div>
+
+                <div class="wish-card yellow">
+                    <div>⭐</div>
+                    <h3 data-uz="Orzular" data-en="Dreams">Orzular</h3>
+                    <p data-uz="Barcha orzularing birin-ketin ro‘yobga chiqsin."
+                       data-en="May all your dreams come true.">
+                       Barcha orzularing birin-ketin ro‘yobga chiqsin.
+                    </p>
+                </div>
+
+                <div class="wish-card blue">
+                    <div>💝</div>
+                    <h3 data-uz="Mehr" data-en="Love">Mehr</h3>
+                    <p data-uz="Atrofing doimo mehribon insonlarga to‘la bo‘lsin."
+                       data-en="May you always be surrounded by caring people.">
+                       Atrofing doimo mehribon insonlarga to‘la bo‘lsin.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOVG'A -->
+        <section class="surprise section" id="surprise">
+
+            <div class="surprise-box">
+
+                <div class="gift-icon">🎁</div>
+
+                <p class="subtitle"
+                   data-uz="SEN UCHUN MAXSUS"
+                   data-en="SOMETHING JUST FOR YOU">
+                   SEN UCHUN MAXSUS
+                </p>
+
+                <h2 data-uz="Kichik bir syurpriz bor..."
+                    data-en="A little surprise for you...">
+                    Kichik bir syurpriz bor...
+                </h2>
+
+                <p data-uz="Ichida senga atalgan alohida tilak yashiringan."
+                   data-en="There is a special message waiting for you.">
+                   Ichida senga atalgan alohida tilak yashiringan.
+                </p>
+
+                <button class="main-btn" id="surpriseBtn"
+                        data-uz="Ochish ✨"
+                        data-en="Reveal ✨">
+                    Ochish ✨
+                </button>
+
+                <div class="hidden-message" id="hiddenMessage">
+
+                    <div class="big-heart">💗</div>
+
+                    <p data-uz="Farangiz, doimo shunday go‘zal tabassuming bilan atrofingga nur ulashib yur. Hayoting quvonchli voqealar, unutilmas xotiralar va cheksiz baxtga to‘lsin. Tug‘ilgan kuning muborak! ❤️"
+                       data-en="Farangiz, keep sharing your light with that beautiful smile. May your life be filled with joyful moments, unforgettable memories, and endless happiness. Happy Birthday! ❤️">
+                       Farangiz, doimo shunday go‘zal tabassuming bilan atrofingga nur ulashib yur. Hayoting quvonchli voqealar, unutilmas xotiralar va cheksiz baxtga to‘lsin. Tug‘ilgan kuning muborak! ❤️
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="footer-heart">♡</div>
+
+        <p data-uz="Mehr bilan, senga atalgan kichik bir sovg‘a."
+           data-en="Made with love, a little gift just for you.">
+           Mehr bilan, senga atalgan kichik bir sovg‘a.
+        </p>
+
+        <span>F&S</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
